@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <form action=""> 
+    <label for="login">login</label>
+    <input type="text" id="login" name="login" required>
+  </form>  
+</body>
+</html>
+
+№2
+
+<form action="#" method="post">
+  <!-- 1. Метка + select для выбора страны -->
+  <label for="country">Выберите страну:</label>
+  <select id="country" name="country" required>
+    <option value="">-- Выберите страну --</option>
+    <!-- 2. Опции -->
+    <option value="russia">Россия</option>
+    <option value="usa">США</option>
+    <option value="canada">Канада</option>
+  </select>
+
+  <br><br>
+
+  <!-- 3. Кнопки -->
+  <button type="submit">Отправить</button>
+  <button type="reset">Сбросить</button>
+</form>
+
+№3
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Форма</title></head>
+<body>
+<form>
+  <!-- Группа 1 -->
+  <fieldset>
+    <legend>Личные данные</legend>
+    <!-- Имя -->
+    <label>Имя: <input type="text" required></label><br>
+    <!-- Почта -->
+    <label>Почта: <input type="email" required></label><br>
+    <!-- Пароль -->
+    <label>Пароль: <input type="password" required></label><br>
+    <!-- Комментарий -->
+    <label>Комментарий: <textarea></textarea></label><br>
+  </fieldset>
+
+  <!-- Группа 2 -->
+  <fieldset>
+    <legend>Выбор</legend>
+    <!-- Страна -->
+    <select>
+      <option>Казахстан</option>
+      <option>Россия</option>
+      <option>США</option>
+      <option>Канада</option>
+    </select><br>
+    <!-- Пол -->
+    <input type="radio" name="pol"> Мужской
+    <input type="radio" name="pol"> Женский<br>
+    <!-- Интересы -->
+    <input type="checkbox"> Спорт
+    <input type="checkbox"> Музыка<br>
+  </fieldset>
+
+  <!-- Кнопки -->
+  <input type="submit" value="Отправить">
+  <input type="reset" value="Сбросить">
+</form>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="homework2.4.css">
+</head>
+<body>
+    <div>на улице сейчас холодно </div>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Приоритет селекторов</title>
+<style>
+  p {
+    color: blue;
+  }
+  .text {
+    color: green;
+  }
+  #main {
+    color: red;
+  }
+</style>
+</head>
+<body>
+
+  <p id="main" class="text">Этот текст будет красным!</p>
+
+</body>
+</html>
+№3
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Селекторы CSS</title>
+<style>
+  h1 {
+    color: darkblue;
+  }
+  p {
+    color: blue;
+    font-size: 18px;
+  }
+  .important {
+    color: green;
+    font-weight: bold;
+  }
+  #unique {
+    color: purple;
+  }
+  .text {
+    color: green;
+  }
+  #main {
+    color: red;
+  }
+</style>
+</head>
+<body>
+  <h1>Задание 1: Виды селекторов</h1>
+  <h1>Это заголовок h1</h1>
+  <p>Это обычный абзац.</p>
+  <p class="important">Это важный абзац.</p>
+  <p id="unique">Это уникальный абзац.</p>
+
+  <h1>Задание 2: Приоритет селекторов</h1>
+  <p id="main" class="text">Этот текст будет красным, потому что ID сильнее класса и тега.</p>
+</body>
+</html>
